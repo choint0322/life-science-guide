@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2022 개정 통합과학1 - 생명 시스템</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Noto+Sans+KR:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Noto Sans KR', 'Inter', sans-serif; background-color: #f8fafc; }
+        .card-hover { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+        .card-hover:hover { transform: translateY(-10px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04); }
+        .glass-morphism { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.3); }
+        .gradient-text { background: linear-gradient(135deg, #10b981 0%, #3b82f6 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        .animate-fadeIn { animation: fadeIn 0.6s ease-out forwards; }
+    </style>
+</head>
+<body class="text-slate-800">
+
+    <nav class="sticky top-0 z-50 glass-morphism px-6 py-4 mb-8">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="w-8 h-8 bg-emerald-500 rounded-lg flex items-center justify-center text-white font-bold">DNA</div>
+                <span class="text-xl font-bold tracking-tight">생명 시스템 <span class="text-emerald-500">LAB</span></span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#intro" class="hover:text-emerald-500 transition">단원 소개</a>
+                <a href="#contents" class="hover:text-emerald-500 transition">학습 콘텐츠</a>
+                <a href="#resources" class="hover:text-emerald-500 transition">자료실</a>
+            </div>
+            <button class="bg-emerald-500 text-white px-5 py-2 rounded-full font-semibold hover:bg-emerald-600 transition shadow-lg shadow-emerald-200">
+                수업 입장
+            </button>
+        </div>
+    </nav>
+
+    <header id="intro" class="max-w-7xl mx-auto px-6 py-12 md:py-24 text-center animate-fadeIn">
+        <span class="inline-block px-4 py-1.5 mb-6 text-sm font-semibold tracking-wide text-emerald-600 uppercase bg-emerald-100 rounded-full">
+            2022 개정 교육과정 | 통합과학1
+        </span>
+        <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+            생명 시스템의 <span class="gradient-text">유기적 상호작용</span>을<br>탐구해봅시다.
+        </h1>
+        <p class="text-lg text-slate-600 max-w-2xl mx-auto mb-10">
+            세포라는 작은 시스템부터 복잡한 유전 정보의 흐름까지, <br>생명을 유지하는 정교한 메커니즘을 시각 자료와 함께 학습합니다.
+        </p>
+        <div class="flex justify-center space-x-4">
+            <a href="#contents" class="px-8 py-3 bg-slate-900 text-white rounded-xl font-medium hover:bg-slate-800 transition">학습 시작하기</a>
+            <button onclick="openModal('intro-video')" class="px-8 py-3 bg-white border border-slate-200 rounded-xl font-medium hover:bg-slate-50 transition">단원 미리보기</button>
+        </div>
+    </header>
+
+    <main id="contents" class="max-w-7xl mx-auto px-6 py-16">
+        <div class="flex justify-between items-end mb-12">
+            <div>
+                <h2 class="text-3xl font-bold mb-2">학습 주제 탐구</h2>
+                <p class="text-slate-500">핵심 개념별 카드 섹션입니다.</p>
+            </div>
+            <div class="text-sm font-medium text-emerald-600 bg-emerald-50 px-3 py-1 rounded-md">총 4개 주제</div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- 주제 1: 세포와 소기관 -->
+            <div class="card-hover bg-white p-8 rounded-3xl border border-slate-100 cursor-pointer group" onclick="openDetail('cell')">
+                <div class="w-14 h-14 bg-blue-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-blue-500 transition-colors duration-300">
+                    <svg class="w-8 h-8 text-blue-500 group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3">01. 세포라는 시스템</h3>
+                <p class="text-slate-500 text-sm leading-relaxed mb-6">생명 시스템의 기본 단위인 세포의 구조와 각 소기관의 유기적 역할에 대해 알아봅니다.</p>
+                <div class="flex items-center text-emerald-500 font-semibold text-sm">
+                    학습내용 확인 <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                </div>
+            </div>
+
+            <!-- 주제 2: 세포막과 수송 -->
+            <div class="card-hover bg-white p-8 rounded-3xl border border-slate-100 cursor-pointer group" onclick="openDetail('transport')">
+                <div class="w-14 h-14 bg-emerald-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-emerald-500 transition-colors duration-300">
+                    <svg class="w-8 h-8 text-emerald-500 group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3">02. 물질 수송의 원리</h3>
+                <p class="text-slate-500 text-sm leading-relaxed mb-6">세포막을 경계로 일어나는 확산과 삼투 현상을 통해 세포가 항상성을 유지하는 방식을 탐구합니다.</p>
+                <div class="flex items-center text-emerald-500 font-semibold text-sm">
+                    학습내용 확인 <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                </div>
+            </div>
+
+            <!-- 주제 3: 생체 촉매(효소) -->
+            <div class="card-hover bg-white p-8 rounded-3xl border border-slate-100 cursor-pointer group" onclick="openDetail('enzyme')">
+                <div class="w-14 h-14 bg-amber-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-amber-500 transition-colors duration-300">
+                    <svg class="w-8 h-8 text-amber-500 group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3">03. 생체 촉매와 효소</h3>
+                <p class="text-slate-500 text-sm leading-relaxed mb-6">대사 작용의 핵심인 효소의 활성화 에너지 조절 원리와 우리 생활 속 효소의 쓰임새를 알아봅니다.</p>
+                <div class="flex items-center text-emerald-500 font-semibold text-sm">
+                    학습내용 확인 <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                </div>
+            </div>
+
+            <!-- 주제 4: 정보의 흐름 -->
+            <div class="card-hover bg-white p-8 rounded-3xl border border-slate-100 cursor-pointer group" onclick="openDetail('info')">
+                <div class="w-14 h-14 bg-purple-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-purple-500 transition-colors duration-300">
+                    <svg class="w-8 h-8 text-purple-500 group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3">04. 생명 정보의 흐름</h3>
+                <p class="text-slate-500 text-sm leading-relaxed mb-6">DNA에서 RNA로, 그리고 단백질로 전달되는 유전 정보의 흐름(전사와 번역) 과정을 학습합니다.</p>
+                <div class="flex items-center text-emerald-500 font-semibold text-sm">
+                    학습내용 확인 <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <section id="resources" class="bg-slate-100 py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">수업 보조 자료실</h2>
+                <p class="text-slate-500">자기주도적 학습을 위한 추가 자료입니다.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-2xl flex items-center space-x-4">
+                    <div class="bg-red-50 p-3 rounded-lg text-red-500">PDF</div>
+                    <div>
+                        <h4 class="font-bold text-slate-800">단원 요약 학습지</h4>
+                        <p class="text-xs text-slate-400">PDF | 2.4MB</p>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl flex items-center space-x-4">
+                    <div class="bg-blue-50 p-3 rounded-lg text-blue-500">VIDEO</div>
+                    <div>
+                        <h4 class="font-bold text-slate-800">실험 관찰 영상</h4>
+                        <p class="text-xs text-slate-400">YouTube | 8:30</p>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl flex items-center space-x-4">
+                    <div class="bg-amber-50 p-3 rounded-lg text-amber-500">QUIZ</div>
+                    <div>
+                        <h4 class="font-bold text-slate-800">단원 형성 평가</h4>
+                        <p class="text-xs text-slate-400">Google Form</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 상세 모달 (Topic Modal) -->
+    <div id="modal-container" class="fixed inset-0 z-[100] hidden flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
+        <div class="bg-white w-full max-w-2xl rounded-3xl overflow-hidden shadow-2xl">
+            <div id="modal-content" class="p-8">
+                <!-- JS가 내용을 주입합니다 -->
+            </div>
+            <div class="bg-slate-50 p-6 flex justify-end">
+                <button onclick="closeModal()" class="px-6 py-2 bg-slate-900 text-white rounded-lg font-medium">닫기</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="py-12 text-center text-slate-400 border-t border-slate-100">
+        <p>© 2024 생명과학 수업 도우미 | 통합과학1 (2022 개정)</p>
+    </footer>
+
+    <script>
+        const topics = {
+            'cell': {
+                title: '세포라는 시스템',
+                subtitle: '구조와 기능의 유기적 관계',
+                content: `
+                    <ul class="space-y-4 text-slate-600 mb-6">
+                        <li class="flex items-start"><span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2 mr-2"></span><span><strong>핵:</strong> 유전 정보(DNA)를 저장하고 세포의 생명 활동을 제어하는 중심입니다.</span></li>
+                        <li class="flex items-start"><span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2 mr-2"></span><span><strong>리보솜:</strong> DNA의 정보를 바탕으로 단백질을 합성하는 공장입니다.</span></li>
+                        <li class="flex items-start"><span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2 mr-2"></span><span><strong>미토콘드리아:</strong> 세포 호흡을 통해 에너지를 생산(ATP)하는 발전소입니다.</span></li>
+                        <li class="flex items-start"><span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2 mr-2"></span><span><strong>엽록체:</strong> 광합성을 통해 빛 에너지를 화학 에너지로 전환합니다(식물세포 전용).</span></li>
+                    </ul>
+                    <img src="https://placehold.co/600x300/e0f2fe/0369a1?text=Cell+Structure+Diagram" class="rounded-xl w-full" alt="세포 구조">
+                `
+            },
+            'transport': {
+                title: '세포막을 통한 물질 수송',
+                subtitle: '선택적 투과성과 세포의 소통',
+                content: `
+                    <div class="grid grid-cols-2 gap-4 mb-6 text-sm">
+                        <div class="p-4 bg-emerald-50 rounded-xl border border-emerald-100">
+                            <h4 class="font-bold text-emerald-800 mb-2">확산 (Diffusion)</h4>
+                            <p>고농도에서 저농도로 입자가 직접 이동하는 현상 (예: 폐에서의 가스 교환)</p>
+                        </div>
+                        <div class="p-4 bg-blue-50 rounded-xl border border-blue-100">
+                            <h4 class="font-bold text-blue-800 mb-2">삼투 (Osmosis)</h4>
+                            <p>저농도에서 고농도로 물 분자가 이동하는 현상 (예: 식물 뿌리의 물 흡수)</p>
+                        </div>
+                    </div>
+                    <p class="text-slate-600 mb-4 font-medium italic">"세포막은 인지질 이중층과 단백질로 구성되어 필요한 물질만 선택적으로 통과시킵니다."</p>
+                `
+            },
+            'enzyme': {
+                title: '생체 촉매와 효소',
+                subtitle: '생명 활동의 가속 페달',
+                content: `
+                    <div class="mb-6 space-y-4">
+                        <p class="text-slate-600">효소는 생명체 내에서 일어나는 화학 반응의 <strong>활성화 에너지</strong>를 낮추어 반응 속도를 빠르게 만듭니다.</p>
+                        <div class="flex space-x-2">
+                            <span class="bg-amber-100 text-amber-800 text-xs px-2 py-1 rounded">열쇠-자물쇠 모델</span>
+                            <span class="bg-amber-100 text-amber-800 text-xs px-2 py-1 rounded">기질 특이성</span>
+                            <span class="bg-amber-100 text-amber-800 text-xs px-2 py-1 rounded">재사용 가능</span>
+                        </div>
+                        <div class="p-4 bg-slate-50 rounded-xl border border-slate-200">
+                            <h4 class="font-bold mb-1">우리 주변의 효소</h4>
+                            <ul class="text-sm text-slate-500 list-disc list-inside">
+                                <li>소화제 (탄수화물, 단백질 분해 효소)</li>
+                                <li>효소 세제 (때 성분 분해)</li>
+                                <li>발효 식품 (김치, 된장 등의 숙성)</li>
+                            </ul>
+                        </div>
+                    </div>
+                `
+            },
+            'info': {
+                title: '생명 정보의 흐름',
+                subtitle: '센트럴 도그마 (Central Dogma)',
+                content: `
+                    <div class="flex flex-col space-y-4">
+                        <div class="flex items-center justify-between p-4 bg-purple-50 rounded-2xl border border-purple-100">
+                            <div class="text-center w-20"><div class="font-bold text-purple-700">DNA</div><div class="text-[10px]">정보 저장</div></div>
+                            <svg class="w-6 h-6 text-purple-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                            <div class="text-center w-20"><div class="font-bold text-purple-700">RNA</div><div class="text-[10px]">전사(Nucleus)</div></div>
+                            <svg class="w-6 h-6 text-purple-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                            <div class="text-center w-20"><div class="font-bold text-purple-700">단백질</div><div class="text-[10px]">번역(Ribosome)</div></div>
+                        </div>
+                        <p class="text-slate-600 text-sm">3개의 염기가 하나의 아미노산을 결정하는 <strong>3염기 조합(Triplet code)</strong> 원리를 학습합니다.</p>
+                        <div class="bg-slate-900 text-emerald-400 p-4 rounded-xl font-mono text-xs">
+                            # Genetic Code Sample<br>
+                            DNA: T-A-C G-A-T...<br>
+                            mRNA: A-U-G C-U-A... (Transcription)
+                        </div>
+                    </div>
+                `
+            }
+        };
+
+        function openDetail(id) {
+            const data = topics[id];
+            const modal = document.getElementById('modal-container');
+            const content = document.getElementById('modal-content');
+            
+            content.innerHTML = `
+                <div class="mb-6">
+                    <span class="text-emerald-500 font-bold tracking-widest text-xs uppercase">Topic Details</span>
+                    <h2 class="text-3xl font-bold mt-1">${data.title}</h2>
+                    <p class="text-slate-400">${data.subtitle}</p>
+                </div>
+                <div class="prose max-w-none">
+                    ${data.content}
+                </div>
+            `;
+            
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            document.getElementById('modal-container').classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        // 모달 바깥 클릭 시 닫기
+        window.onclick = function(event) {
+            const modal = document.getElementById('modal-container');
+            if (event.target == modal) {
+                closeModal();
+            }
+        }
+    </script>
+</body>
+</html>
